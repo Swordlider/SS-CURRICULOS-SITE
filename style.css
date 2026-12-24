@@ -27,3 +27,21 @@
 .hero-art .resume-section.white{color:#f2cbe6!important}
 @media(max-width:950px){.header .menu-toggle{display:block!important}.header .nav{display:none!important;position:absolute!important;top:78px!important;left:0!important;right:0!important;background:#211a27!important;padding:22px!important;flex-direction:column!important;gap:18px!important}.header .nav.open{display:flex!important}.hero{grid-template-columns:1fr!important}.hero-art{height:380px!important}}
 @media(max-width:650px){.header .nav{top:68px!important}.hero{padding:55px 6% 65px!important}.hero-art{height:330px!important}.hero-art .resume-front{transform:scale(.82) rotate(-7deg) translate(-15px,15px)!important}.hero-art .resume-back{transform:scale(.82) rotate(9deg) translate(35px,-12px)!important}}
+
+/* Layout reinforcement */
+.header{display:flex!important;justify-content:space-between!important;align-items:center!important}
+.header .brand{display:flex!important;align-items:center!important;gap:10px!important;white-space:nowrap!important}
+.header .brand b,.header .brand small{display:block!important}
+.header .menu-toggle{display:none!important}
+.header .nav{display:flex!important;flex-direction:row!important;align-items:center!important;gap:clamp(14px,2vw,30px)!important}
+.header .nav a{display:inline-block!important;white-space:nowrap!important;line-height:1.5!important;margin:0!important}
+.hero{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:center!important}
+.hero-art{display:flex!important;position:relative!important;min-height:420px!important;align-items:center!important;justify-content:center!important}
+.hero-art .resume{position:absolute!important;display:flex!important;flex-direction:row!important;width:270px!important;height:350px!important;overflow:hidden!important}
+.hero-art .resume-back{display:block!important}
+.hero-art .resume-front{display:flex!important}
+.hero-art .resume-sidebar{display:block!important;flex:0 0 34%!important;width:34%!important}
+.hero-art .resume-content{display:block!important;flex:1!important;min-width:0!important}
+.hero-art .resume-content h3,.hero-art .resume-section,.hero-art .line{display:block!important}
+@media(max-width:950px){.header .menu-toggle{display:block!important}.header .nav{display:none!important;position:absolute!important;top:78px!important;left:0!important;right:0!important;flex-direction:column!important;gap:18px!important}.header .nav.open{display:flex!important}.hero{grid-template-columns:1fr!important}.hero-art{min-height:380px!important}}
+@media(max-width:650px){.header .nav{top:68px!important}.hero-art{min-height:330px!important}}
