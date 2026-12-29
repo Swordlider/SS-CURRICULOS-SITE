@@ -1,0 +1,1 @@
+const contact="https://contate.me/sscurriculo";for(const id of ["mainWhatsapp","floatingWhatsapp","catalogWhatsapp"]){const e=document.getElementById(id);if(e)e.href=contact;}document.getElementById("year").textContent=new Date().getFullYear();document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector(".nav").classList.remove("open")));
